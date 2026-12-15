@@ -1,0 +1,36 @@
+# Ramais da família ARA 5xx (gerado por: ./bin/ara550 catalogo)
+510	Voice Operations	Operações por voz	127.0.0.1:5100
+516	Pesquisa Web	Pesquisa na web	127.0.0.1:5160
+517	Analista de Dados	Análise de dados	127.0.0.1:5170
+518	World Builder	Construção de mundos	127.0.0.1:5180
+519	Casa Inteligente	Automação residencial	127.0.0.1:5190
+520	Inbox Zero	Caixa de entrada zerada	127.0.0.1:5200
+521	Saúde Pessoal	Exames, hábitos e consultas	127.0.0.1:5210
+522	Finanças Pessoais	Orçamento, metas e investimentos	127.0.0.1:5220
+523	Estudos	Trilhas, revisão e prática	127.0.0.1:5230
+524	Carreira	Currículo, vagas e entrevistas	127.0.0.1:5240
+525	Jurídico Pessoal	Contratos e direitos	127.0.0.1:5250
+526	Imobiliário	Buscar, comparar e avaliar imóveis	127.0.0.1:5260
+527	Viagens	Do voo ao roteiro	127.0.0.1:5270
+528	Culinária	Receitas, cardápios e compras	127.0.0.1:5280
+529	Fitness Coach	Treinos e evolução	127.0.0.1:5290
+530	Sono	Rotina, qualidade e higiene do sono	127.0.0.1:5300
+531	Pets	Cuidados, vacinas e rotina	127.0.0.1:5310
+532	Jardinagem	Plantas, regas e estações	127.0.0.1:5320
+533	Professor de Música	Prática, teoria e repertório	127.0.0.1:5330
+534	Idiomas	Conversação, vocabulário e imersão	127.0.0.1:5340
+535	Leitura	Biblioteca, metas e resenhas	127.0.0.1:5350
+536	Escrita Criativa	Histórias, personagens e revisão	127.0.0.1:5360
+537	Cinema	Filmes e séries	127.0.0.1:5370
+538	Games Companion	Guias, builds e backlog	127.0.0.1:5380
+539	Analista Esportivo	Estatísticas e tabelas	127.0.0.1:5390
+540	Curador de Notícias	Briefing sem ruído	127.0.0.1:5400
+541	Compras Inteligentes	Comparar preços	127.0.0.1:5410
+542	Mudanças	Organizar a mudança	127.0.0.1:5420
+543	Eventos	Festas, listas e fornecedores	127.0.0.1:5430
+544	Família	Agenda, tarefas e memórias	127.0.0.1:5440
+545	Mobilidade	Carro, transporte e rotas	127.0.0.1:5450
+546	Casa Sustentável	Energia, água e consumo	127.0.0.1:5460
+547	Acessibilidade	Digital acessível	127.0.0.1:5470
+548	Segundo Cérebro	Memória, notas e conexões	127.0.0.1:5480
+549	Pequenos Negócios	Gestão, clientes e caixa	127.0.0.1:5490
